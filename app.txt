@@ -1,1 +1,3 @@
 DevFuturo
+Não sei mexer em nada e não sei se o processo está correto
+Pelo que eu entendi o commit consegue te mostrar o histórico de alteração e te permite colocar uma legenda por commit, então se voce fizer uma alteração específica, fizer o commit da mesma com a legenda que a explica, você faz um passo a passo do seu próprio código, sendo assim auxiliando bastante a manutenção do código seja por você mesmo ou um terceiro.
